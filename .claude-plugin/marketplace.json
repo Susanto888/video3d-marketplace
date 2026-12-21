@@ -1,0 +1,11 @@
+{
+  "name": "video3d-marketplace",
+  "owner": { "name": "Susanto888" },
+  "plugins": [
+    {
+      "name": "video-percakapan-3d",
+      "source": "./plugins/video-percakapan-3d",
+      "description": "Video percakapan animasi 3D (9:16) dari voiceover: tokoh low-poly dengan mata berkedip dan mulut bergerak mengikuti suara, tanpa caption."
+    }
+  ]
+}
