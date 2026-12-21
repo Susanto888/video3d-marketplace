@@ -6,6 +6,7 @@ yang bergerak mengikuti suara. Tanpa caption dan tanpa label nama.
 
 ## Instal
 Di Claude Code:
+```
 git clone https://github.com/Susanto888/video3d-marketplace.git
 cp -r video3d-marketplace/plugins/video-percakapan-3d/skills/video-percakapan-3d ~/.claude/skills/
 ```
