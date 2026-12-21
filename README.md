@@ -10,8 +10,8 @@ Di Claude Code:
 git clone https://github.com/Susanto888/video3d-marketplace.git
 cp -r video3d-marketplace/plugins/video-percakapan-3d/skills/video-percakapan-3d ~/.claude/skills/
 ```
-```
 atau sebagai Plugin:
+```
 /plugin marketplace add Susanto888/video3d-marketplace
 /plugin install video-percakapan-3d@video3d-marketplace
 ```
